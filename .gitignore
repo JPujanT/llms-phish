@@ -1,0 +1,6 @@
+__pycache__
+*.out
+*.json
+*.pkl
+*.pdf
+*.log
